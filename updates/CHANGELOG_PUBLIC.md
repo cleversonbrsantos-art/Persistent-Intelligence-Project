@@ -12,6 +12,16 @@ Implementation details, proprietary systems, internal architectures, and experim
 
 ## Since June 2026
 
+### Field Note #003 — December 2026 State Audit
+
+Development paused in late October 2026. Before restarting, a full read-only audit of the code, the database and the logs was carried out.
+
+External model dependency was re-measured at 80.6% to 87.4%, depending on the method. The audit separated what runs from what exists only as design, listed the defects found, and reframed the goal: depend less on what repeats, depend well on what is new.
+
+See: `field-notes/003-december-2026-state-audit.md`
+
+---
+
 ### Phoenix V2 Publications (September 2026)
 
 A companion paper, a book and an open reference implementation were published under the name Phoenix V2.
