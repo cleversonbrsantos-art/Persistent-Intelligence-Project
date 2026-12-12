@@ -14,6 +14,7 @@ Unlike observations, which record verified behaviors, and milestones, which reco
 | -- | ----- |
 | FIELD-NOTE-001 | Overnight Unattended Run: Background Activity Scaling and Fallback Resilience |
 | FIELD-NOTE-002 | Data Integrity Audit and Correction of Previously Published Metrics |
+| FIELD-NOTE-003 | December 2026 State Audit: What Runs, What Is Designed, and What the Data Shows |
 
 ---
 
